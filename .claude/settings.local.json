@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plane__get_sprint_issues",
+      "mcp__plane__get_issue_detail",
+      "Bash(npm install *)",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(npm list *)",
+      "Bash(npx eslint *)",
+      "mcp__plane__update_issue_status",
+      "Bash(npx lint-staged *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(jobs *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git merge *)",
+      "Bash(git ls-tree *)"
+    ]
+  }
+}

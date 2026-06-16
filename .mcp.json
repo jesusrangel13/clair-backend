@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "plane": {
+      "command": "python3",
+      "args": ["/Users/jesusrangel/Development/mcp/plane-mcp/server.py"],
+      "env": {
+        "PLANE_API_KEY":     "plane_api_168fea18d69241be874cce2edcf296ff",
+        "PLANE_WORKSPACE":   "jarl-dev",
+        "PLANE_PROJECT_ID":  "095339bc-8c95-466a-bf05-a3414c9f4247"
+      }
+    }
+  }
+}
